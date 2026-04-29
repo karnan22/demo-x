@@ -1,0 +1,19 @@
+Create a responsive frontend clone of the social media platform X (formerly Twitter) using modern web technologies. Use HTML5, CSS3, JavaScript (ES6+), and optionally React.js with a component-based architecture.
+
+Requirements:
+
+Design a clean and modern UI similar to X (Twitter)
+Include core layout:
+Header (logo, search bar, profile icon)
+Sidebar navigation (Home, Explore, Notifications, Messages)
+Main feed (posts/tweets with text, images, likes, comments, reposts)
+Right sidebar (trending topics, suggestions)
+Implement responsive design (mobile, tablet, desktop)
+Add basic interactivity:
+Like, comment, and share buttons (UI only)
+Post creation input box (no backend required)
+Use reusable components (if using React)
+Apply modern UI/UX practices (hover effects, transitions, spacing)
+Use Bootstrap 5 or Material UI (optional)
+Organize project with proper folder structure
+Include sample dummy data for posts
